@@ -99,7 +99,6 @@ int main() {
 }
 
 ```
-
 ## OUTPUT
 
 <img width="1630" height="965" alt="76d70e0f-b13c-4c6b-998f-fda59201f238" src="https://github.com/user-attachments/assets/5c8857d2-17bf-4f53-b572-db472d843f96" />
